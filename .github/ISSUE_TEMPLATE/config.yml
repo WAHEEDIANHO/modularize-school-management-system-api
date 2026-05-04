@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Documentation
+    url: https://your-docs-link.com
+    about: Please check documentation before opening an issue

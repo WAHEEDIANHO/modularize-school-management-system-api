@@ -1,0 +1,24 @@
+name: 🛠️ Task
+description: General development or infrastructure task
+title: "[Task]: "
+labels: ["task"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 📌 Description
+      placeholder: Describe the task...
+
+  - type: textarea
+    id: checklist
+    attributes:
+      label: ✅ Checklist
+      placeholder: |
+        - [ ] Step 1
+        - [ ] Step 2
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 🧠 Notes
+      placeholder: Additional context

@@ -1,0 +1,46 @@
+name: 🚀 Feature
+description: Create a new feature or module task
+title: "[Feature]: "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 📌 Description
+      description: Clearly describe what needs to be implemented and why
+      placeholder: Describe the feature...
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: ✅ Acceptance Criteria
+      description: Define what success looks like
+      placeholder: |
+        - [ ] Condition 1
+        - [ ] Condition 2
+        - [ ] Condition 3
+    validations:
+      required: true
+
+  - type: textarea
+    id: technical
+    attributes:
+      label: 🧠 Technical Notes
+      description: Architecture, constraints, or implementation details
+      placeholder: Add technical notes...
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: 🔗 Dependencies
+      description: Related issues or required modules
+      placeholder: e.g. Requires Tenant module
+
+  - type: textarea
+    id: testing
+    attributes:
+      label: 🧪 Testing Notes
+      description: How should this be tested?
+      placeholder: Steps to verify functionality

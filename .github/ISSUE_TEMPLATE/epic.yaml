@@ -1,0 +1,36 @@
+name: 🧩 Epic
+description: High-level feature grouping multiple issues
+title: "[EPIC]: "
+labels: ["epic"]
+body:
+  - type: textarea
+    id: overview
+    attributes:
+      label: 📌 Overview
+      description: Describe the module or large feature
+      placeholder: Explain the epic...
+    validations:
+      required: true
+
+  - type: textarea
+    id: goals
+    attributes:
+      label: 🎯 Goals
+      placeholder: |
+        - Goal 1
+        - Goal 2
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: 📋 Tasks
+      description: Link child issues
+      placeholder: |
+        - [ ] #issueNumber Task name
+        - [ ] #issueNumber Task name
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 🧠 Notes
+      description: Architecture or decisions

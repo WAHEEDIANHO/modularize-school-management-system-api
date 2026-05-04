@@ -1,0 +1,28 @@
+name: ♻️ Refactor
+description: Improve code structure without changing functionality
+title: "[Refactor]: "
+labels: ["refactor"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 📌 Description
+      placeholder: What needs refactoring?
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 🎯 Reason
+      placeholder: Why is this refactor needed?
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: 📦 Scope
+      placeholder: Affected modules/files
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: ⚠️ Risks
+      placeholder: Any potential side effects?
